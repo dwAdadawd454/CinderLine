@@ -1,0 +1,9 @@
+# Settings for Render (render.com): runs server.py on the free plan.
+services:
+  - type: web
+    name: cinderline
+    runtime: python
+    plan: free
+    buildCommand: "true"
+    startCommand: python3 server.py
+    healthCheckPath: /
